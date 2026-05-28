@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where claude *)",
+      "Bash(ls \"C:/aaron/Ditto\" 2>/dev/null || echo \"Directory does not exist yet\")",
+      "Read(//c/aaron/Ditto/**)"
+    ]
+  }
+}
